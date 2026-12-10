@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+<rect width="900" height="240" rx="20" fill="#071321"/>
+<g fill="none" stroke="#00d9ff" stroke-width="3" opacity=".7">
+<path d="M0 60H160V110H260M900 180H740V130H640M120 240V190H220V160M780 0V50H690V85"/>
+<path d="M270 120H370V75H450M450 165H550V120H640"/>
+</g>
+<g fill="#071321" stroke="#00d9ff" stroke-width="3"><circle cx="160" cy="60" r="7"/><circle cx="260" cy="110" r="7"/><circle cx="740" cy="180" r="7"/><circle cx="640" cy="130" r="7"/><circle cx="450" cy="75" r="7"/><circle cx="550" cy="165" r="7"/></g>
+<g fill="#b8f5ff" font-family="monospace" text-anchor="middle"><text x="450" y="112" font-size="30" font-weight="bold">ENGINEERING</text><text x="450" y="148" font-size="17" opacity=".8">SENSE  •  COMPUTE  •  ACTUATE</text></g>
+</svg>

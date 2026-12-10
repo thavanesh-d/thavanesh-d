@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050c19"/><stop offset="1" stop-color="#112b45"/></linearGradient><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#b7d3df"/><stop offset="1" stop-color="#42677c"/></linearGradient></defs>
+<rect width="900" height="460" rx="22" fill="url(#bg)"/>
+<path d="M100 360H800" stroke="#00d9ff" stroke-opacity=".3" stroke-width="2"/>
+<g transform="translate(450 220)">
+ <ellipse cx="0" cy="145" rx="130" ry="22" fill="#000" opacity=".45"/>
+ <g class="tilt">
+  <rect x="-35" y="-145" width="70" height="220" rx="18" fill="url(#metal)" stroke="#00d9ff" stroke-width="3"/>
+  <rect x="-63" y="-112" width="126" height="65" rx="10" fill="#0c2434" stroke="#00d9ff" stroke-width="3"/>
+  <text x="0" y="-73" fill="#8cf4ff" font-size="19" font-family="monospace" text-anchor="middle">ESP32</text>
+  <rect x="-26" y="-165" width="52" height="24" rx="5" fill="#d6e6ed"/>
+  <circle cx="-98" cy="85" r="60" fill="#0a121a" stroke="#7e9eac" stroke-width="9"/><circle cx="98" cy="85" r="60" fill="#0a121a" stroke="#7e9eac" stroke-width="9"/>
+  <circle cx="-98" cy="85" r="19" fill="#00d9ff"/><circle cx="98" cy="85" r="19" fill="#00d9ff"/>
+  <path d="M-35 70H35" stroke="#9cefff" stroke-width="8"/>
+ </g>
+ <path d="M0 -185V-165" stroke="#00d9ff" stroke-width="3"/>
+</g>
+<text x="38" y="48" fill="#9befff" font-family="monospace" font-size="19">SELF-BALANCING / IMU + PID FEEDBACK</text>
+<style>.tilt{transform-origin:450px 220px;animation:balance 3.2s ease-in-out infinite}@keyframes balance{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}</style>
+</svg>

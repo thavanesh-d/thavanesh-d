@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050c19"/><stop offset="1" stop-color="#0b2942"/></linearGradient>
+ <linearGradient id="pcb" x2="0.8" y2="1"><stop stop-color="#153e50"/><stop offset="1" stop-color="#071923"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="520" rx="24" fill="url(#bg)"/>
+<g stroke="#00d9ff" opacity=".22" fill="none"><path d="M0 110H180V170H260M900 360H730V300H650M100 520V420H180V360M820 0V90H730V140"/><circle cx="180" cy="170" r="5"/><circle cx="730" cy="300" r="5"/></g>
+<g transform="translate(450 260)">
+ <g class="orbit"><ellipse rx="270" ry="165" fill="none" stroke="#00d9ff" stroke-opacity=".35" stroke-width="2"/><ellipse rx="220" ry="125" fill="none" stroke="#377dff" stroke-opacity=".25" stroke-width="1.5"/></g>
+ <g class="float">
+  <path d="M-190 -95L145 -95L195 -55L195 110L-140 110L-190 70Z" fill="#06131e" stroke="#00d9ff" stroke-width="3"/>
+  <path d="M-190 70L-140 110V130L-190 90Z" fill="#092b3b"/><path d="M195 110L145 130V110L195 90Z" fill="#092b3b"/>
+  <rect x="-105" y="-70" width="210" height="150" rx="14" fill="#334b5a" stroke="#a8d4e4" stroke-width="3"/>
+  <rect x="-88" y="-53" width="176" height="116" rx="8" fill="#8197a4" stroke="#00d9ff" stroke-width="2"/>
+  <text x="0" y="12" fill="#071521" font-family="monospace" font-size="30" font-weight="bold" text-anchor="middle">ESP32</text>
+  <rect x="-38" y="-120" width="76" height="30" rx="5" fill="#b6c6d0" stroke="#e7f8ff" stroke-width="2"/>
+  <g fill="#e8b84d"><circle cx="-165" cy="-55" r="6"/><circle cx="-165" cy="-20" r="6"/><circle cx="-165" cy="15" r="6"/><circle cx="-165" cy="50" r="6"/><circle cx="165" cy="-55" r="6"/><circle cx="165" cy="-20" r="6"/><circle cx="165" cy="15" r="6"/><circle cx="165" cy="50" r="6"/></g>
+  <g stroke="#00d9ff" stroke-width="3" opacity=".7" fill="none"><path d="M-145 -80H-115V-100H-80M115 85H145V65H170M-140 90H-115V70"/></g>
+ </g>
+</g>
+<style>
+.orbit{transform-origin:450px 260px;animation:orbit 12s linear infinite}
+.float{transform-origin:450px 260px;animation:float 4s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+</style>
+</svg>

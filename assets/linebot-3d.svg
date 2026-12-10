@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050c19"/><stop offset="1" stop-color="#102b45"/></linearGradient><linearGradient id="body" x2="0" y2="1"><stop stop-color="#19c9e8"/><stop offset="1" stop-color="#07506b"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="900" height="460" rx="22" fill="url(#bg)"/>
+<path d="M0 350H900" stroke="#00d9ff" stroke-opacity=".18"/>
+<path d="M80 390C190 310 245 400 350 320S520 240 610 320 750 390 830 260" fill="none" stroke="#00d9ff" stroke-width="5" stroke-dasharray="12 12" filter="url(#g)"><animate attributeName="stroke-dashoffset" from="0" to="-96" dur="3s" repeatCount="indefinite"/></path>
+<g transform="translate(450 230)">
+ <ellipse cx="0" cy="125" rx="185" ry="26" fill="#000" opacity=".45"/>
+ <g class="bot">
+  <path d="M-130 -25L-90 -95H90L130 -25L95 65H-95Z" fill="url(#body)" stroke="#8af3ff" stroke-width="4"/>
+  <rect x="-65" y="-75" width="130" height="80" rx="12" fill="#102333" stroke="#00d9ff" stroke-width="3"/>
+  <rect x="-45" y="-58" width="90" height="35" rx="6" fill="#06131e" stroke="#6beeff"/>
+  <g fill="#00eaff"><circle cx="-25" cy="-40" r="5"/><circle cx="0" cy="-40" r="5"/><circle cx="25" cy="-40" r="5"/></g>
+  <circle cx="-112" cy="45" r="48" fill="#101820" stroke="#8aa9b5" stroke-width="8"/><circle cx="112" cy="45" r="48" fill="#101820" stroke="#8aa9b5" stroke-width="8"/>
+  <circle cx="-112" cy="45" r="15" fill="#00d9ff"/><circle cx="112" cy="45" r="15" fill="#00d9ff"/>
+  <path d="M-90 5H90" stroke="#d5faff" stroke-width="4" opacity=".5"/>
+ </g>
+</g>
+<text x="38" y="48" fill="#9befff" font-family="monospace" font-size="19">PETTA 2.0 / PID AUTONOMOUS ROBOTICS</text>
+<style>.bot{transform-origin:450px 230px;animation:bob 2.8s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}</style>
+</svg>
